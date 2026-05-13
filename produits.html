@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afrostyle Shop - Produits</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    
+    <header class="header">
+        <a href="index.html" class="logo">AFRO<span>STYLE</span></a>
+        <nav>
+            <ul class="nav">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="about.html">A propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produits - AFROSTYLE SHOP</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#FEF3C7;
+color:#1F2937;
+}
+
+header{
+background:#111827;
+padding:20px 40px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+.section{
+padding:60px 40px;
+}
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+color:#92400E;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.price{
+color:#D97706;
+font-weight:bold;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 18px;
+background:#065F46;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+footer{
+background:#111827;
+color:white;
+padding:40px;
+margin-top:50px;
+}
+
+.footer-content{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.copy{
+text-align:center;
+margin-top:20px;
+}
+
+@media(max-width:768px){
+
+.section{
+padding:40px 20px;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+}
+
+}
+
+
+@media(max-width:900px){
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+.footer-content{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:600px){
+
+header{
+padding:20px;
+}
+
+.logo{
+font-size:22px;
+text-align:center;
+width:100%;
+}
+
+nav ul{
+flex-direction:column;
+align-items:center;
+gap:10px;
+margin-top:15px;
+}
+
+.section{
+padding:35px 20px;
+}
+
+.section-title{
+font-size:28px;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.card img{
+height:250px;
+}
+
+.footer-content{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+
+
+<section class="section">
+
+<h2 class="section-title">Nos Produits</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="image.png/pchemise.png" alt="">
+<div class="card-content">
+<h3>Chemise Wax</h3>
+<p>Catégorie : Homme</p>
+<p>Chemise moderne avec motifs africains idéale pour les sorties.</p>
+<p class="price">25 000 FCFA</p>
+<a href="#" class="btn">Commander</a>
+</div>
+</div>
+
+<div class="card">
+<img src="image.png/probe.png" alt="">
+<div class="card-content">
+<h3>Robe Africaine</h3>
+<p>Catégorie : Femme</p>
+<p>Robe stylée et confortable inspirée des tissus traditionnels.</p>
+<p class="price">35 000 FCFA</p>
+<a href="#" class="btn">Commander</a>
+</div>
+</div>
+
+<div class="card">
+<img src="image.png/pboubou.png" alt="">
+<div class="card-content">
+<h3>Boubou Moderne</h3>
+<p>Catégorie : Homme / Femme</p>
+<p>Boubou revisité avec une coupe contemporaine.</p>
+<p class="price">40 000 FCFA</p>
+<a href="#" class="btn">Commander</a>
+</div>
+</div>
+
+<div class="card">
+<img src="image.png/psac.png" alt="">
+<div class="card-content">
+<h3>Sac Artisanal</h3>
+<p>Catégorie : Accessoire</p>
+<p>Sac fabriqué à la main en cuir et tissu africain.</p>
+<p class="price">15 000 FCFA</p>
+<a href="#" class="btn">Commander</a>
+</div>
+</div>
+
+<div class="card">
+<img src="image.png/psandale.png" alt="">
+<div class="card-content">
+<h3>Sandales</h3>
+<p>Catégorie : Accessoire</p>
+<p>Sandales artisanales confortables et élégantes.</p>
+<p class="price">12 000 FCFA</p>
+<a href="#" class="btn">Commander</a>
+</div>
+</div>
+
+<div class="card">
+<img src="image.png/pjupe.png" alt="">
+<div class="card-content">
+<h3>Jupe Longue Wax</h3>
+<p>Catégorie : Femme</p>
+<p>Jupe longue et fluide aux couleurs vives.</p>
+<p class="price">20 000 FCFA</p>
+<a href="#" class="btn">Commander</a>
+</div>
+</div>
+
+</div>
+
+
+</section>
+
+
+     <div class="A21">
+            <div class="A22">
+                <div class="A23">
+                    <h2 class="a8">AFROSTYLE SHOP</h2>
+                    <p class="a9">Exprime ton style avec élégance
+                        et fierté</p>
+                </div>
+                <div class="A24">
+                    <p class="O3">Liens rapides</p>
+                        <div class="a10"><a class="a11" href="./index.html">Acceuil</a></div>
+                        <div class="a10"><a class="a11" href="./collection.html">Collections</a></div>
+                        <div class="a10"><a class="a11" href="./produits.html">Produits</a></div>
+                        <div class="a10"><a class="a11" href="./abouts.html">A Propos</a></div>
+                        <div class="a10"><a class="a11" href="./contact.html">Contact</a></div>
+                </div>
+                <div class="A25">
+                    <p class="O3">Addresse</p>
+                    <p class="a12">123,Avenue de la mode <br>
+                    <br>
+                    Dakar, Sénégal</p>
+                </div>
+                <div class="A26">
+                    <p class="O3">Contact</p>
+                    <p class="a12">+221 78 476 61 80 <br>
+                    <br>
+                    zeynabsissoko@gmail.com</p>
+                </div>
+            </div>
+            <div class="A27">
+                <p class="a13">Copyright © 2026 AFROSTYLE SHOP. Tous droits réservés.</p>
+            </div>
+        </div>
+
+</body>
+</html>
+
+</body>
+</html>
